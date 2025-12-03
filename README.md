@@ -1,6 +1,4 @@
-# MoodTracker (Assessment 3)
-
-Sruthy Ramesh (s3988110)
+# MoodTracker
 
 This is my implementation for the timed assessment. I used SwiftUI + SwiftData with a simple MVVM split:
 
@@ -27,7 +25,7 @@ This is my implementation for the timed assessment. I used SwiftUI + SwiftData w
 * Tap ADD DETAILS to enter optional notes.
 * Tap SAVE & GO to persist and see a success alert.
 
-## Custom gesture (Task 4)
+## Custom gesture
 
 The custom sequenced gesture (“long-press then swipe left”) is implemented directly on the descriptor grid inside HomeView.swift, using a LongPressGesture sequenced before a DragGesture. When the gesture completes, the app switches to a list of saved entries.
 
